@@ -1,4 +1,4 @@
-Note: Due to UT Austin Strict Policy over Academic Integrity, I cannot post my code, or solutions to this assignment.
+## Note: Due to UT Austin Strict Policy over Academic Integrity, I cannot post my code, or solutions to this assignment.
 
 In this homework, we will train **deep networks** to classify images from *SuperTuxKart*.
 
